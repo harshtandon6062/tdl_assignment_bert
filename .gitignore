@@ -1,0 +1,7 @@
+# Ignore everything
+*
+
+# Except these files
+!.gitignore
+!bert_squad_qa.ipynb
+!requirements.txt
